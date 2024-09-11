@@ -1,6 +1,6 @@
 Welcome to the 2024-2-Spring-MVC-Study wiki!
 
-# [Home](https:) 
+# [Home](https://github.com/APPS-sookmyung/2024-2-Spring-MVC-Study/wiki) 
 
 ## 📒 WWL (What We Learned)
 
