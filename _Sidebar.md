@@ -4,7 +4,7 @@
 <summary>🌱 Week 1: </summary>
 <div markdown="1">
 
-- 
+- [1주차 정리 이해림](https://github.com/APPS-sookmyung/2024-2-Spring-MVC-Study/wiki/%5B1%EC%A3%BC%EC%B0%A8-%EC%9D%B4%ED%95%B4%EB%A6%BC%5D)
 
 - 
 
