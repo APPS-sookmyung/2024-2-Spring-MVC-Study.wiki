@@ -6,7 +6,7 @@
 
 - [1주차 정리 이해림](https://github.com/APPS-sookmyung/2024-2-Spring-MVC-Study/wiki/%5B1%EC%A3%BC%EC%B0%A8-%EC%A0%95%EB%A6%AC-%EC%9D%B4%ED%95%B4%EB%A6%BC%5D)
 
-- [1주차 정리 이지은] (https://github.com/APPS-sookmyung/2024-2-Spring-MVC-Study/wiki/%5BMVC-study-1%EC%A3%BC%EC%B0%A8-%EC%9D%B4%EC%A7%80%EC%9D%80%5D)
+- [1주차 정리 이지은](https://github.com/APPS-sookmyung/2024-2-Spring-MVC-Study/wiki/%5BMVC-study-1%EC%A3%BC%EC%B0%A8-%EC%9D%B4%EC%A7%80%EC%9D%80%5D)
 
 </div>
 </details>
