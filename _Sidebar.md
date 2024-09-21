@@ -15,7 +15,7 @@
 <summary>🌱 Week 2: </summary>
 <div markdown="1">
 
-- 
+- [2주차 정리 이해림]()
 
 - 
 
