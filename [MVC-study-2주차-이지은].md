@@ -624,6 +624,7 @@ public class HelloServlet extends HttpServlet {
 ```json
 HTTP/1.1 200 OK
 Content-Type: image/png
+cache-control:%20max-age=31536000, must-revalidate
 ETag: "abc123"
 Last-Modified: Mon, 01 Jan 2024 12:00:00 GMT
 ```
@@ -634,7 +635,7 @@ Last-Modified: Mon, 01 Jan 2024 12:00:00 GMT
 HTTP/1.1 200 OK
 Content-Type: text/css
 Cache-Control: max-age=3600
-Last-Modified: Mon, 01 Jan 2024 12:99:00 GMT
+Last-Modified: Mon, 01 Jan 2024 12:00:00 GMT
 ```
 
 ### JavaScript 파일 응답 헤더
