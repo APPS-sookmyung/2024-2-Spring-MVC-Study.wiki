@@ -590,12 +590,13 @@ public class HelloServlet extends HttpServlet {
 
 본인의 네트워크에서 2xx 상태코드와 3xx 상태코드를 확인해보고 해당 동작을 설명하기
 
-![image.png](https://prod-files-secure.s3.us-west-2.amazonaws.com/de50da18-e07f-45e1-a0a6-a7e4f76e0735/927f90a1-2ef0-4eec-a62d-ec73a6513123/image.png)
+
+![image (1)](https://github.com/user-attachments/assets/3ba28ce8-20a2-45dd-9bb8-2a77f9bd08ec)
 
 
 - 이미지 조회하면 200 OK
+![image (2)](https://github.com/user-attachments/assets/fe8ce7d3-7b80-47e5-a20a-4428e7093943)
 
-![image.png](https://prod-files-secure.s3.us-west-2.amazonaws.com/de50da18-e07f-45e1-a0a6-a7e4f76e0735/44fc1c3e-eb13-4eb6-8442-f09988a97cf2/image.png)
 
 - 307 리다이렉트
 
