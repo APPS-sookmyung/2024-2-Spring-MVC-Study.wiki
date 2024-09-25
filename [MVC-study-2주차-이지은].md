@@ -586,11 +586,18 @@ public class HelloServlet extends HttpServlet {
 - JSP도 서블릿으로 변환되어서 사용
 - 동시 요청을 위한 멀티 쓰레드 처리 지원
 --- 
-# 2주차 과제
-
 ## 과제 1. 실제 웹 페이지에서 2xx 코드, 3xx 코드 작동 확인해보기
 
 본인의 네트워크에서 2xx 상태코드와 3xx 상태코드를 확인해보고 해당 동작을 설명하기
+
+![image.png](https://prod-files-secure.s3.us-west-2.amazonaws.com/de50da18-e07f-45e1-a0a6-a7e4f76e0735/927f90a1-2ef0-4eec-a62d-ec73a6513123/image.png)
+
+
+- 이미지 조회하면 200 OK
+
+![image.png](https://prod-files-secure.s3.us-west-2.amazonaws.com/de50da18-e07f-45e1-a0a6-a7e4f76e0735/44fc1c3e-eb13-4eb6-8442-f09988a97cf2/image.png)
+
+- 307 리다이렉트
 
 ## 과제 2. 응답 헤더 작성해보기
 
@@ -614,23 +621,34 @@ public class HelloServlet extends HttpServlet {
 ### 이미지 파일 응답 헤더
 
 ```json
-
+HTTP/1.1 200 OK
+Content-Type: image/png
+ETag: "abc123"
+Last-Modified: Mon, 01 Jan 2024 12:00:00 GMT
 ```
 
 ### CSS 파일 응답 헤더
 
 ```json
-
+HTTP/1.1 200 OK
+Content-Type: text/css
+Cache-Control: max-age=3600
+Last-Modified: Mon, 01 Jan 2024 12:99:00 GMT
 ```
 
 ### JavaScript 파일 응답 헤더
 
 ```json
-
+HTTP/1.1 200 OK
+Content-Type: app/js
+Cache-Control: no-cache, no-store, must-revalidate
 ```
 
 ### 프로필 이미지 응답 헤더 (인증 필요)
 
 ```json
-
+HTTP/1.1 200 OK
+Content-Type: image/jpeg
+Cache-Control: private, max-age=600
+Authorization: Bearer <JWT Token>
 ```
