@@ -62,7 +62,7 @@
 <summary>🌱 Week 6: </summary>
 <div markdown="1">
 
-- 
+- [6주차 정리 이해림](https://github.com/APPS-sookmyung/2024-2-Spring-MVC-Study/wiki/%5B6%EC%A3%BC%EC%B0%A8-%EC%A0%95%EB%A6%AC-%EC%9D%B4%ED%95%B4%EB%A6%BC%5D)
 
 - 
 
